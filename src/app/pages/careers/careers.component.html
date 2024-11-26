@@ -1,0 +1,46 @@
+<app-breadcum [pageTitle]="pageTitle"></app-breadcum>
+<section class="p-0">
+    <div class="container">
+        <div class="row justify-content-center pt-50px pb-50px" *ngFor="let item of filteredCareers">
+            <div class="col-12 col-xl-6 col-lg-6 col-md-6 bg-slate-blue">
+                <div class="p-15 xl-ps-8 xl-pe-8 md-ps-2 md-pe-2">
+                    <h3 class="text-white alt-font fw-600 mb-20px fs-28">{{item.position}}</h3>
+                    <h3><span
+                            class="alt-font d-inline-block fs-20 fw-500 text-gradient-light-gray-white text-decoration-line-bottom-medium border-color-base-color-transparent">Qualifications
+                        </span></h3>
+                    <ul class="p-0 fs-18 list-style-03 fw-500">
+                        <span [innerHTML]="item.qualifications"></span>
+                    </ul>
+                    <p class="fs-20 fw-500"><span
+                            class="alt-font d-inline-block mb-15px text-gradient-light-gray-white text-decoration-line-bottom-medium border-color-base-color-transparent">Experience
+                        </span>
+                        : {{item.experience}}</p>
+                    <p class="fs-20 fw-500"><span
+                            class="alt-font d-inline-block mb-15px fw-500 text-gradient-light-gray-white text-decoration-line-bottom-medium border-color-base-color-transparent">Job
+                            Location
+                        </span>
+                        : {{item.location}} </p>
+                    <a href="careers-form"
+                        class="btn btn-large btn-gradient-sky-blue-pink btn-round-edge btn-hover-animation-switch">
+                        <span>
+                            <span class="btn-text">Apply Now</span>
+                            <span class="btn-icon"><i class="fa-solid fa-arrow-right"></i></span>
+                            <span class="btn-icon"><i class="fa-solid fa-arrow-right"></i></span>
+                        </span>
+                    </a>
+                </div>
+            </div>
+            <div class="col-12 col-xl-6 col-lg-6 col-md-6" style="background-color: #0c1e40;">
+                <div class="p-15 xl-ps-8 xl-pe-8 md-ps-2 md-pe-2">
+                    <span
+                        class="alt-font d-inline-block mb-15px fs-20 fw-500 text-gradient-light-gray-white text-decoration-line-bottom-medium border-color-base-color-transparent">Responsibilities
+                    </span>
+
+                    <ul class="p-0 fs-18 list-style-03 fw-500">
+                        <span [innerHTML]="item.responsibilities"></span>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

@@ -1,0 +1,85 @@
+<app-breadcum [pageTitle]="pageTitle"></app-breadcum>
+<section class="pt-70px pb-70px">
+    <div class="container">
+        <ng-container *ngFor="let team of teams">
+            <div class="row align-teams-center mt-30px"
+                style="background-color: #cbdee0;border-top-right-radius: 50px;border-top-left-radius: 50px;box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;">
+                <div class="col-lg-6 col-md-6 md-mb-50px">
+                    <figure class="position-relative m-0 md-w-90">
+                        <img src="assets/images/teams/{{team.profile}}" class="w-100 border-radius-6px" alt>
+                    </figure>
+                </div>
+                <div class="col-lg-6 col-md-6 justify-content-center m-auto">
+                    <div class="mb-20px md-mb-15px">
+                        <div class="separator-line-1px w-50px bg-black d-inline-block align-middle me-10px opacity-2">
+                        </div>
+                        <span class="d-inline-block text-dark-gray align-middle fw-500 fs-20">{{team.position}}</span>
+                    </div>
+                    <h3 class="fw-700 text-dark-gray ls-minus-2px sm-ls-minus-1px w-90 lg-w-100">{{team.name}}</h3>
+                    <div class="w-100 lg-w-100">
+                        <p><a href="mailto:{{team.mail}}" class="mb-30px text-dark-gray"><img
+                                    src="assets/images/icons/email.png" class="w-40px" />
+                                {{team.mail}}</a></p>
+                        <p><a href="tell:{{team.phone}}" class="mb-30px text-dark-gray"><img
+                                    src="assets/images/icons/phone-call.png" class="w-40px" />
+                                {{team.phone}}</a></p>
+                        <p class="text-dark-gray"><img src="assets/images/icons/mortarboard.png" class="w-40px" />
+                            {{team.education}}</p>
+                    </div>
+                    <a href="{{team.linkedin}}"
+                        class="btn btn-large text-white mt-20px bg-gradient-blue-ironstone-brown btn-hover-animation-switch btn-round-edge btn-box-shadow xs-me-20px xs-mb-10px">
+                        <span>
+                            <span class="btn-text">Linkedin</span>
+                            <span class="btn-icon"><i class="feather icon-feather-arrow-right"></i></span>
+                            <span class="btn-icon"><i class="feather icon-feather-arrow-right"></i></span>
+                        </span>
+                    </a>
+                </div>
+            </div>
+            <div class="row p-30px" style="background-color: #0c1e40;">
+                <div class="col-12 col-xl-6 col-lg-6 col-md-6">
+                    <div class="p-15px xl-ps-8 xl-pe-8 md-ps-2 md-pe-2">
+                        <span
+                            class="alt-font d-inline-block mb-15px fs-20 fw-500 text-white text-decoration-line-bottom-medium border-color-base-color-transparent">Experience
+                            & Expertise
+                        </span>
+                        <ul class="p-0 fs-18 list-style-03 fw-500">
+                            <span [innerHTML]="team.experience"></span>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-12 col-xl-6 col-lg-6 col-md-6">
+                    <div class="p-15px xl-ps-8 xl-pe-8 md-ps-2 md-pe-2">
+                        <span
+                            class="alt-font d-inline-block mb-15px fs-20 fw-500 text-gradient-light-gray-white text-decoration-line-bottom-medium border-color-base-color-transparent">Achievements
+                        </span>
+                        <ul class="p-0 fs-18 list-style-03 fw-500">
+                            <span [innerHTML]="team.achievements"></span>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-12 col-xl-6 col-lg-6 col-md-6">
+                    <div class="p-15px xl-ps-8 xl-pe-8 md-ps-2 md-pe-2">
+                        <span
+                            class="alt-font d-inline-block mb-15px fs-20 fw-500 text-gradient-light-gray-white text-decoration-line-bottom-medium border-color-base-color-transparent">Industries
+                            Served
+                        </span>
+                        <ul class="p-0 fs-18 list-style-03 fw-500">
+                            <span [innerHTML]="team.served"></span>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-12 col-xl-6 col-lg-6 col-md-6">
+                    <div class="p-15px xl-ps-8 xl-pe-8 md-ps-2 md-pe-2">
+                        <span
+                            class="alt-font d-inline-block mb-15px fs-20 fw-500 text-gradient-light-gray-white text-decoration-line-bottom-medium border-color-base-color-transparent">Skills
+                        </span>
+                        <ul class="p-0 fs-18 list-style-03 fw-500">
+                            <span [innerHTML]="team.skills"></span>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </ng-container>
+    </div>
+</section>

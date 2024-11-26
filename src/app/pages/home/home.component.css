@@ -1,0 +1,24 @@
+.text-sm-start {
+    text-align: center !important;
+}
+.opacity-1 {
+    opacity: 0.2;
+}
+.bg-yellow {
+    background-color: #82c21f;
+}
+.vertical-title-center .title{
+    padding: 10px;
+}
+.elements-social ul li a{
+    justify-content: left;
+}
+.social-icon-style-04 ul li a:hover span{
+    left: -10px;
+}
+.team{
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}

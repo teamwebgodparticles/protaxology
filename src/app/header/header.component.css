@@ -1,0 +1,22 @@
+header .navbar-brand img {
+    max-height: 50px;
+}
+
+.navbar .navbar-nav .nav-link {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+header.sticky.sticky-active [data-header-hover=light] {
+    margin: 20px;
+    border-radius: 55px !important;
+}
+
+.navbar .navbar-nav .nav-link {
+    color: black;
+}
+
+.navbar .navbar-nav .nav-item:hover .nav-link,
+.navbar .navbar-nav .nav-item.active .nav-link {
+    color: #012e53 !important;
+}

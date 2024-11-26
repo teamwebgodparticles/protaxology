@@ -1,0 +1,77 @@
+<section class="pb-0 ipad-top-space-margin md-pt-0">
+    <div class="container">
+        <div class="row align-items-center justify-content-center">
+            <div class="col-12 col-xl-12 col-lg-12 text-center position-relative page-title-double-large">
+                <div class="d-flex flex-column justify-content-center extra-very-small-screen">
+                    <h1 class="text-dark-gray alt-font fw-700" style="line-height: 70px;">{{ blogs?.title }}</h1>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="pt-30px pb-30px">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-8"
+                data-anime="{ &quot;el&quot;: &quot;childs&quot;, &quot;translateY&quot;: [50, 0], &quot;opacity&quot;: [0,1], &quot;duration&quot;: 1200, &quot;delay&quot;: 0, &quot;staggervalue&quot;: 150, &quot;easing&quot;: &quot;easeOutQuad&quot; }">
+                <img src="{{blogs?.image}}" class="mb-30px" />
+                <div class="text-dark-gray" [innerHTML]="blogs.content"></div>
+            </div>
+            <aside class="col-12 col-xl-4 col-lg-4 col-md-7 ps-55px xl-ps-50px lg-ps-15px sidebar">
+                <div class="mb-15 md-mb-50px xs-mb-35px">
+                    <div
+                        class="fw-600 fs-19 lh-22 ls-minus-05px text-dark-gray border-bottom border-color-dark-gray border-2 d-block mb-30px pb-15px position-relative">
+                        Popular posts</div>
+                    <ul class="popular-post-sidebar position-relative">
+                        <li class="d-flex align-items-center" *ngFor="let item of blog">
+                            <figure>
+                                <a [routerLink]="'/blog/' + item.id" target="_parent"><img
+                                        src="{{item.image}}" class="w-100px h-100px"></a>
+                            </figure>
+                            <div class="col media-body">
+                                <a [routerLink]="'/blog/' + item.id" target="_parent"
+                                    class="fw-600 fs-17 text-dark-gray d-inline-block mb-10px">{{ truncateTitle(item.title, 7) }}</a>
+                                <div><p class="d-inline-block fs-15">{{item.date}}</p></div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>                                
+                <div class="mb-15 md-mb-50px xs-mb-35px elements-social social-icon-style-10">
+                    <div
+                        class="fw-600 fs-19 lh-22 ls-minus-05px text-dark-gray border-bottom border-color-dark-gray border-2 d-block mb-30px pb-15px position-relative">
+                        Stay connected</div>
+                    <div class="row row-cols-2 row-cols-lg-2 justify-content-center align-items-center g-0">
+                        <div
+                            class="col border-bottom border-end border-color-extra-medium-gray ps-25px pe-25px xl-ps-15px xl-pe-15px lg-ps-10px lg-pe-10px pt-10px pb-10px">
+                            <a class="linkedin text-dark-gray" href="https://in.linkedin.com/company/protaxology-advisors-private-limited/" target="_blank">
+                                <i class="fa-brands fa-linkedin-in fs-18 me-10px"></i>
+                                <span class="fw-500">Linkedin</span>
+                            </a>
+                        </div>
+                        <div
+                            class="col border-bottom border-color-extra-medium-gray ps-25px pe-25px xl-ps-15px xl-pe-15px lg-ps-10px lg-pe-10px pt-10px pb-10px">
+                            <a class="Phone text-dark-gray" href="tel:04447430951">
+                                <i class="fa-solid fa-phone-volume fs-18 me-10px"></i>
+                                <span class="fw-500">Call us</span>
+                            </a>
+                        </div>                        
+                        <div
+                            class="col border-end border-color-extra-medium-gray ps-25px pe-25px xl-ps-15px xl-pe-15px lg-ps-10px lg-pe-10px pt-10px pb-10px">
+                            <a class="Mail text-dark-gray" href="mailto:" target="_blank">
+                                <i class="fa-regular fa-envelope fs-18 me-10px"></i>
+                                <span class="fw-500">Mail</span>
+                            </a>
+                        </div>
+                        <div
+                            class="col border-color-extra-medium-gray ps-25px pe-25px xl-ps-15px xl-pe-15px lg-ps-10px lg-pe-10px pt-10px pb-10px">
+                            <a class="Whatsapp text-dark-gray" href="#" target="_blank">
+                                <i class="fa-brands fa-instagram fs-18 me-10px"></i>
+                                <span class="fw-500">Whatsapp</span>
+                            </a>
+                        </div>                                        
+                    </div>
+                </div>                
+            </aside>
+        </div>
+    </div>
+</section>
